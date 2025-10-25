@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G. S. Ogochukwu Nwaokeoma | Portfolio</title>
+  <meta name="description" content="Official portfolio of G. S. Ogochukwu Nwaokeoma — cybersecurity expert, media professional, and app developer from Nigeria, currently based in Israel." />
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <style>
+    body {
+      background: radial-gradient(circle at top, #020617, #0f172a);
+      color: #f1f5f9;
+      font-family: 'Poppins', sans-serif;
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 1rem;
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- Header / Hero -->
+  <section class="text-center py-12 px-4" data-aos="fade-up">
+    <h1 class="text-3xl md:text-5xl font-bold text-cyan-400">G. S. Ogochukwu Nwaokeoma</h1>
+    <p class="mt-3 text-lg md:text-xl text-gray-300">
+      Cybersecurity Expert • Media Professional • App Developer • Activist
+    </p>
+    <p class="max-w-2xl mx-auto mt-6 text-gray-400">
+      Welcome to my official website. I’m a Nigerian-born cybersecurity expert, app developer, and advocate for digital transformation. Through technology, I build systems that empower individuals, strengthen communities, and promote transparency in governance.
+    </p>
+    <div class="mt-6 flex justify-center gap-4">
+      <a href="#projects" class="bg-cyan-500 hover:bg-cyan-600 text-white px-5 py-2 rounded-full font-semibold">🔒 Explore My Work</a>
+      <a href="#contact" class="bg-transparent border border-cyan-500 text-cyan-400 hover:bg-cyan-500 hover:text-white px-5 py-2 rounded-full font-semibold">💬 Contact Me</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-10 px-6" data-aos="fade-right">
+    <div class="glass p-6 md:p-10 max-w-4xl mx-auto">
+      <h2 class="text-2xl font-bold text-cyan-400 mb-4">👤 About Me</h2>
+      <p class="text-gray-300 leading-relaxed">
+        G. S. Ogochukwu Nwaokeoma (born March 30, 1996) is a Nigerian cybersecurity expert, media professional, app developer, and activist.
+        He founded and co-developed the <strong>Abia Artisans App</strong> and <strong>Rent Easy App</strong>, both designed to empower people through technology.
+      </p>
+      <p class="text-gray-300 mt-3">
+        In 2023, he was appointed Senior Special Assistant to the Governor of Abia State, Dr. Okezie Victor Ikpeazu, where he managed digital communication, civic engagement, and public relations.
+      </p>
+      <p class="text-gray-300 mt-3">
+        Currently based in Israel, Ogochukwu works with Millennia Human Resources, contributing to cybersecurity, information management, and digital resilience.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-10 px-6" data-aos="fade-left">
+    <h2 class="text-center text-2xl font-bold text-cyan-400 mb-6">💻 Projects</h2>
+    <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+      <div class="glass p-6">
+        <h3 class="text-xl font-semibold text-cyan-300">🔹 Abia Artisans App</h3>
+        <p class="text-gray-300 mt-2">
+          A platform connecting local artisans directly with clients—eliminating middlemen and promoting fair visibility. Co-developed with Engr. Collins Chinaza Josiah.
+        </p>
+      </div>
+      <div class="glass p-6">
+        <h3 class="text-xl font-semibold text-cyan-300">🔹 Rent Easy App</h3>
+        <p class="text-gray-300 mt-2">
+          Simplifies the rental process for landlords and tenants. Promotes transparency and reduces housing exploitation in Nigeria.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Professional Summary -->
+  <section class="py-10 px-6" data-aos="fade-up">
+    <div class="glass p-6 md:p-10 max-w-4xl mx-auto">
+      <h2 class="text-2xl font-bold text-cyan-400 mb-4">🧠 Professional Summary</h2>
+      <p class="text-gray-300">
+        Innovative, data-driven professional with 7 years of experience in social media management, cybersecurity, and digital strategy. Specializes in protecting systems from cyberattacks and driving digital growth through technology.
+      </p>
+      <ul class="list-disc list-inside mt-4 text-gray-300">
+        <li>Cybersecurity & Ethical Hacking</li>
+        <li>Digital Communication</li>
+        <li>Time Management & Critical Thinking</li>
+        <li>Interpersonal Collaboration</li>
+        <li>Flexibility & Adaptability</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Awards -->
+  <section class="py-10 px-6" data-aos="zoom-in">
+    <div class="glass p-6 max-w-3xl mx-auto text-center">
+      <h2 class="text-2xl font-bold text-cyan-400 mb-4">🏅 Awards & Recognition</h2>
+      <p class="text-gray-300">
+        Recipient of multiple humanitarian and leadership awards for outstanding service in youth empowerment, digital transformation, and civic responsibility.
+      </p>
+    </div>
+  </section>
+
+  <!-- Personal Life -->
+  <section class="py-10 px-6" data-aos="fade-up-right">
+    <div class="glass p-6 md:p-10 max-w-4xl mx-auto">
+      <h2 class="text-2xl font-bold text-cyan-400 mb-4">❤️ Personal Life</h2>
+      <p class="text-gray-300">
+        Married to Izuchi Nwogu, a Public Administration graduate of Abia State Polytechnic, Aba. They currently live in Israel where he continues to mentor young Africans in digital literacy and cyber awareness.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-10 px-6" data-aos="fade-up">
+    <h2 class="text-center text-2xl font-bold text-cyan-400 mb-6">🔗 Connect with Me</h2>
+    <div class="glass p-6 max-w-3xl mx-auto text-center">
+      <p class="text-gray-300">💼 <a href="#" class="text-cyan-400 hover:underline">LinkedIn Profile</a></p>
+      <p class="text-gray-300">📘 <a href="#" class="text-cyan-400 hover:underline">Facebook Profile</a></p>
+      <p class="text-gray-300">✉️ <a href="mailto:gsogochukwunwaokeoma@gmail.com" class="text-cyan-400 hover:underline">gsogochukwunwaokeoma@gmail.com</a></p>
+      <p class="text-gray-300">📞 <a href="tel:+972538739194" class="text-cyan-400 hover:underline">+972 53-8739194</a></p>
+      <p class="text-gray-300 mt-4">📍 Based in Israel</p>
+    </div>
+  </section>
+
+  <footer class="text-center py-6 text-gray-500 text-sm">
+    © 2025 G. S. Ogochukwu Nwaokeoma | All Rights Reserved
+  </footer>
+
+  <script>
+    AOS.init({ duration: 800 });
+  </script>
+</body>
+</html>
